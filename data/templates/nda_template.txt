@@ -1,0 +1,30 @@
+NON-DISCLOSURE AGREEMENT
+
+1. Parties
+
+This agreement is between {company_a} and {company_b}.
+
+2. Confidential Information
+
+Confidential Information means non-public business and technical
+information shared between the parties.
+
+3. Obligations
+
+Each party agrees to keep the other party's Confidential
+Information confidential.
+
+4. Duration
+
+This Agreement begins on {start_date} and continues
+for {duration_years} years.
+
+5. Termination
+
+Either party may terminate this Agreement by providing
+{notice_days} days written notice.
+
+6. Governing Law
+
+The parties will identify the governing law
+in a separately signed schedule.

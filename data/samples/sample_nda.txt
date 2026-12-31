@@ -1,0 +1,30 @@
+NON-DISCLOSURE AGREEMENT
+
+1. Parties
+
+This agreement is between Acme Ltd and Beta Ltd.
+
+2. Confidential Information
+
+Confidential Information means non-public business
+and technical information shared between the parties.
+
+3. Obligations
+
+Each party agrees to keep the other party's
+Confidential Information confidential.
+
+4. Duration
+
+This Agreement begins on 1 January 2027 and continues
+for two years.
+
+5. Termination
+
+Either party may terminate this Agreement by providing
+30 days written notice.
+
+6. Governing Law
+
+The parties will identify the governing law
+in a separately signed schedule.
